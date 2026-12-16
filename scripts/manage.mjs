@@ -5,9 +5,10 @@ import { fileURLToPath } from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { normalizeEntry } from '../src/catalog.mjs';
+import { fetchSteamDraft } from '../src/steam-import.mjs';
 
 const exec = promisify(execFile);
-export function createManager(root, { runCommands = true, port = 8791 } = {}) {
+export function createManager(root, { runCommands = true, port = 8791, steamRequest = fetch } = {}) {
   const file = resolve(root, 'data/manual-games.json');
   let busy = false, lastJob = { status: 'idle', message: '' };
   const json = (res, code, body) => res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }).end(JSON.stringify(body));
@@ -37,13 +38,18 @@ export function createManager(root, { runCommands = true, port = 8791 } = {}) {
     try {
       if (req.method === 'GET' && url.pathname === '/') {
         const html = await readFile(resolve(root, 'manager/index.html'), 'utf8');
-        res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'", 'X-Content-Type-Options': 'nosniff' }).end(html); return;
+        res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' https:; frame-ancestors 'none'", 'X-Content-Type-Options': 'nosniff' }).end(html); return;
       }
       if (req.method === 'GET' && url.pathname === '/api/data') {
         const archive = await snapshot();
         json(res, 200, { games: archive.games.map(({ id, title, recordType }) => ({ id, title, recordType })), entries: (await load()).entries }); return;
       }
       if (req.method === 'GET' && url.pathname === '/api/status') { json(res, 200, { ...lastJob, busy }); return; }
+      if (req.method === 'GET' && url.pathname === '/api/steam-info') {
+        const archive = await snapshot();
+        json(res, 200, await fetchSteamDraft(url.searchParams.get('url'), { request: steamRequest, knownGames: archive.games }));
+        return;
+      }
       if (busy) { json(res, 409, { error: '현재 작업이 끝난 후 다시 시도해주세요.' }); return; }
       if (req.method === 'POST' && url.pathname === '/api/entry') {
         busy = true;

@@ -11,12 +11,15 @@ test('local manager saves, updates and removes records and rejects foreign origi
   await mkdir(join(root, 'public'));
   await writeFile(join(root, 'data/manual-games.json'), '{"entries":[]}');
   await writeFile(join(root, 'public/archive.json'), '{"games":[{"id":"steam-123","title":"게임","recordType":"review"}]}');
-  const server = createManager(root, { port: 0, runCommands: false });
+  const server = createManager(root, { port: 0, runCommands: false, steamRequest: async () => ({ ok: true, json: async () => ({ 123: { success: true, data: { name: "자동 게임", header_image: "https://example.com/image.jpg", short_description: "Sort ducks" } } }) }) });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   t.after(async () => { await new Promise(resolve => server.close(resolve)); await rm(root, { recursive: true }); });
   const origin = `http://127.0.0.1:${server.address().port}`;
   const payload = { id: 'test-vod', targetId: 'steam-123', videos: [{ title: '다시보기', url: 'https://example.com/video' }] };
   const send = (path, body, requestOrigin = origin) => fetch(origin + path, { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: requestOrigin }, body: JSON.stringify(body) });
+  const steam = await fetch(origin + '/api/steam-info?url=' + encodeURIComponent('https://store.steampowered.com/app/123/')).then(r => r.json());
+  assert.equal(steam.title, '자동 게임');
+  assert.equal(steam.tagline, '오리 정리하는 게임');
   assert.equal((await send('/api/entry', payload, 'https://example.org')).status, 403);
   assert.equal((await send('/api/entry', payload)).status, 200);
   payload.videos.push({ title: '2편', url: 'https://example.com/video2' });

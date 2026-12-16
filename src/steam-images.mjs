@@ -1,4 +1,5 @@
 import { httpsUrl } from './catalog.mjs';
+import { draftTagline } from './steam-import.mjs';
 
 export async function fillMissingSteamImages(entries, request = fetch) {
   const result = structuredClone(entries), cache = new Map(), warnings = [];
@@ -14,7 +15,7 @@ export async function fillMissingSteamImages(entries, request = fetch) {
         const data = (await response.json())?.[id];
         if (!data?.success) throw new Error('게임 정보 없음');
         const image = httpsUrl(data.data?.header_image);
-        const tagline = String(data.data?.short_description || '').replace(/<[^>]*>/g, ' ').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim().slice(0, 200);
+        const tagline = data.data?.short_description ? draftTagline({ ...data.data, steamAppId: id }) : '';
         cache.set(id, { image, tagline });
       } catch {
         cache.set(id, '');
