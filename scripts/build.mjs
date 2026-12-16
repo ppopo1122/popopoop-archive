@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { exportArchive } from '../src/export.mjs';
 import { mergeCatalog } from '../src/catalog.mjs';
 import { fillMissingLiveDates } from '../src/vod-dates.mjs';
+import { fillMissingSteamImages } from '../src/steam-images.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = process.argv.find(arg => arg.startsWith('--source='))?.slice(9);
@@ -22,8 +23,9 @@ if (source || !process.env.GITHUB_ACTIONS) {
   const manualPath = resolve(root, 'data/manual-games.json');
   const before = await readFile(manualPath, 'utf8');
   const manual = JSON.parse(before);
-  const dates = await fillMissingLiveDates(manual.entries);
-  for (const warning of dates.warnings) console.warn(warning);
+  const images = await fillMissingSteamImages(manual.entries);
+  const dates = await fillMissingLiveDates(images.entries);
+  for (const warning of [...images.warnings, ...dates.warnings]) console.warn(warning);
   if (JSON.stringify(manual.entries) !== JSON.stringify(dates.entries)) {
     if (await readFile(manualPath, 'utf8') !== before) throw new Error('영상 기록이 수정 중입니다. 다시 업데이트해주세요.');
     manual.entries = dates.entries;

@@ -39,7 +39,7 @@ export function mergeCatalog(archive, entries = []) {
     }
     result.games.push({
       id: steamId ? `steam-${steamId}` : `video-${entry.id}`, title: entry.title, steamUrl: entry.steamUrl,
-      image: entry.image || (steamId ? `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${steamId}/header.jpg` : ''), media: [],
+      image: entry.image, media: [],
       tagline: '다시보기로 남긴 플레이 기록', summary: entry.summary, genres: entry.genres,
       players: '', price: '', releaseDate: '', steamRating: '', tier: '', recordType: 'video', videos: entry.videos,
       // A video record has no inferred review, recommendation or rating.
