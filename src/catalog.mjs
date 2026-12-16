@@ -17,7 +17,9 @@ export function normalizeEntry(raw) {
   const videos = raw.videos.map((video, i) => {
     const url = httpsUrl(video.url);
     if (!url) throw new Error(`${i + 1}번째 다시보기에 올바른 https 영상 주소를 입력해주세요.`);
-    return { title: text(video.title) || `다시보기 ${i + 1}`, url };
+    const liveDate = text(video.liveDate);
+    if (liveDate && (!/^\d{4}-\d{2}-\d{2}$/.test(liveDate) || Number.isNaN(Date.parse(liveDate)) || new Date(liveDate).toISOString().slice(0, 10) !== liveDate)) throw new Error(`${i + 1}번째 영상의 라이브 날짜를 확인해주세요.`);
+    return { title: text(video.title) || `다시보기 ${i + 1}`, url, ...(liveDate ? { liveDate } : {}) };
   }).filter((video, index, values) => values.findIndex(item => item.url === video.url) === index);
   if (!targetId && !videos.length) throw new Error('영상 기록 게임에는 다시보기 링크를 하나 이상 추가해주세요.');
   return { id, targetId, title: title.slice(0, 200), steamUrl, image, playedAt, summary: text(raw.summary).slice(0, 10000), genres: [...new Set((Array.isArray(raw.genres) ? raw.genres : []).map(text).filter(Boolean))].slice(0, 15), videos };

@@ -38,3 +38,12 @@ test('unsafe links, invalid dates, missing titles and missing targets are reject
   assert.throws(() => normalizeEntry({ id: 'bad', title: '게임', videos: [] }), /하나 이상/);
   assert.throws(() => mergeCatalog(archive, [{ id: 'bad', targetId: 'missing', videos: [video] }]), /찾지 못했습니다/);
 });
+
+
+test('per-video live dates survive save and export, while unknown dates remain unset', () => {
+  const videos = [{ ...video, liveDate: '2026-12-03' }, { title: '2편', url: 'https://example.com/second' }];
+  const result = mergeCatalog(archive, [{ id: 'dated-vods', targetId: 'steam-123', videos }]);
+  assert.equal(result.games[0].videos[0].liveDate, '2026-12-03');
+  assert.equal(result.games[0].videos[1].liveDate, undefined);
+  assert.throws(() => normalizeEntry({ id: 'bad-date', targetId: 'steam-123', videos: [{ ...video, liveDate: '2026-02-30' }] }), /라이브 날짜/);
+});

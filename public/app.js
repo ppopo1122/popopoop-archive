@@ -74,7 +74,7 @@ function videoSection(game) {
     if (!url) return '';
     const host = new URL(url).hostname;
     const platform = /(^|\.)(youtube\.com|youtu\.be)$/.test(host) ? 'YouTube' : /sooplive\.co\.kr|afreecatv\.com/.test(host) ? 'SOOP' : /twitch\.tv/.test(host) ? 'Twitch' : /naver\.com/.test(host) ? '치지직' : host;
-    return `<a class="vod-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true">▶</span><span><small>${esc(platform)} · 다시보기 ${index + 1}</small><strong>${esc(video.title || '플레이 다시보기')}</strong></span><b>영상 보기</b></a>`;
+    return `<a class="vod-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true">▶</span><span><small>${esc(platform)} · 다시보기 ${index + 1}${video.liveDate ? ` · <time datetime="${esc(video.liveDate)}">라이브 ${date(video.liveDate)}</time>` : ''}</small><strong>${esc(video.title || '플레이 다시보기')}</strong></span><b>영상 보기</b></a>`;
   }).join('')}</div>` : '<p class="vod-empty">아직 등록된 다시보기 링크가 없습니다.</p>'}</section>`;
 }
 function reviewBlock(review, index, currentTier = "") {
