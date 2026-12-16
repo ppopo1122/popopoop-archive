@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T13:19:13.587Z",
+  "updatedAt": "2026-12-16T13:29:35.771Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
@@ -48,7 +48,9 @@
           "playTime": "7시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4991240",
@@ -92,7 +94,9 @@
           "playTime": "4시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4832970",
@@ -136,7 +140,9 @@
           "playTime": "2.5",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-3758950",
@@ -181,7 +187,9 @@
           "playTime": "11시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4911390",
@@ -226,7 +234,9 @@
           "playTime": "2.7시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-3314580",
@@ -271,7 +281,9 @@
           "playTime": "2.9시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-2069070",
@@ -315,7 +327,9 @@
           "playTime": "4.3시간",
           "recommend": "비추천 👎"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-5085740",
@@ -360,7 +374,9 @@
           "playTime": "3.7시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4353350",
@@ -404,7 +420,9 @@
           "playTime": "2.2시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-3170490",
@@ -448,7 +466,9 @@
           "playTime": "76분",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4656000",
@@ -492,7 +512,9 @@
           "playTime": "4.2시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4073860",
@@ -536,7 +558,9 @@
           "playTime": "3.3시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4928820",
@@ -581,7 +605,9 @@
           "playTime": "4.4시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4001890",
@@ -626,7 +652,9 @@
           "playTime": "2시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4934370",
@@ -671,7 +699,9 @@
           "playTime": "100분",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4268200",
@@ -715,7 +745,9 @@
           "playTime": "79분",
           "recommend": "비추천 👎"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "steam-4992070",
@@ -759,7 +791,9 @@
           "playTime": "4시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     },
     {
       "id": "game-ReStory%3A%20Chill%20Electronics%20Repairs",
@@ -803,7 +837,9 @@
           "playTime": "9시간",
           "recommend": "추천 👍"
         }
-      ]
+      ],
+      "recordType": "review",
+      "videos": []
     }
   ]
 }

@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, mkdir, writeFile, readFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createManager } from '../scripts/manage.mjs';
+
+test('local manager saves, updates and removes records and rejects foreign origins', async t => {
+  const root = await mkdtemp(join(tmpdir(), 'popo-manager-test-'));
+  await mkdir(join(root, 'data'));
+  await mkdir(join(root, 'public'));
+  await writeFile(join(root, 'data/manual-games.json'), '{"entries":[]}');
+  await writeFile(join(root, 'public/archive.json'), '{"games":[{"id":"steam-123","title":"게임","recordType":"review"}]}');
+  const server = createManager(root, { port: 0, runCommands: false });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  t.after(async () => { await new Promise(resolve => server.close(resolve)); await rm(root, { recursive: true }); });
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const payload = { id: 'test-vod', targetId: 'steam-123', videos: [{ title: '다시보기', url: 'https://example.com/video' }] };
+  const send = (path, body, requestOrigin = origin) => fetch(origin + path, { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: requestOrigin }, body: JSON.stringify(body) });
+  assert.equal((await send('/api/entry', payload, 'https://example.org')).status, 403);
+  assert.equal((await send('/api/entry', payload)).status, 200);
+  payload.videos.push({ title: '2편', url: 'https://example.com/video2' });
+  assert.equal((await send('/api/entry', payload)).status, 200);
+  const saved = JSON.parse(await readFile(join(root, 'data/manual-games.json'), 'utf8'));
+  assert.equal(saved.entries.length, 1);
+  assert.equal(saved.entries[0].videos.length, 2);
+  assert.equal((await send('/api/entry', { ...payload, videos: [{ url: 'file:///private' }] })).status, 400);
+  assert.equal((await send('/api/remove', { id: 'test-vod' })).status, 200);
+  assert.equal(JSON.parse(await readFile(join(root, 'data/manual-games.json'), 'utf8')).entries.length, 0);
+});

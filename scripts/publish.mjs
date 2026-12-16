@@ -40,7 +40,7 @@ if (setup) {
   if (!run(['remote']).split('\n').includes('origin')) run(['remote', 'add', 'origin', remote]);
 }
 if (run(['remote', 'get-url', 'origin']) !== remote) throw new Error('Unexpected Git remote.');
-run(['add', '--', 'package.json', '.gitignore', '.github', 'public', 'src', 'scripts', 'tests', 'docs', 'README.md', 'update-archive.bat', 'preview.bat', 'publish-archive.bat']);
+run(['add', '--', 'package.json', '.gitignore', '.github', 'public', 'src', 'scripts', 'tests', 'data', 'manager', 'docs', 'README.md', 'update-archive.bat', 'preview.bat', 'publish-archive.bat', 'manage-archive.bat']);
 if (run(['status', '--porcelain'])) { run(['commit', '-m', setup ? 'Create standalone public game review archive' : 'Update public game review archive']); console.log('Committed public archive files.'); }
 run(['push', '-u', 'origin', 'main']);
 console.log('Pushed archive to GitHub.');

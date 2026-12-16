@@ -2,6 +2,7 @@ import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { exportArchive } from '../src/export.mjs';
+import { mergeCatalog } from '../src/catalog.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = process.argv.find(arg => arg.startsWith('--source='))?.slice(9);
@@ -17,11 +18,12 @@ if (source || !process.env.GITHUB_ACTIONS) {
     catch (error) { throw new Error(`회차 읽기 실패: ${id}: ${error.message}`); }
   }
   if (!sessions.length) throw new Error('공개할 회차 데이터가 없습니다.');
-  await writeFile(dataPath, `${JSON.stringify(exportArchive(sessions), null, 2)}\n`);
+  const manual = JSON.parse(await readFile(resolve(root, 'data/manual-games.json'), 'utf8'));
+  await writeFile(dataPath, `${JSON.stringify(mergeCatalog(exportArchive(sessions), manual.entries), null, 2)}\n`);
 }
 const data = JSON.parse(await readFile(dataPath, 'utf8'));
 if (!data.games?.length) throw new Error('공개할 게임 데이터가 없습니다.');
 await mkdir(resolve(root, 'docs'), { recursive: true });
 await cp(resolve(root, 'public'), resolve(root, 'docs'), { recursive: true });
 await writeFile(resolve(root, 'docs/.nojekyll'), '');
-console.log(`공유 사이트 생성 완료: ${data.games.length}개 게임 / ${data.games.reduce((n, game) => n + game.reviews.length, 0)}개 리뷰`);
+console.log(`공유 사이트 생성 완료: ${data.games.length}개 게임 / ${data.games.filter(game => game.recordType !== 'video').reduce((n, game) => n + game.reviews.length, 0)}개 리뷰 / ${data.games.reduce((n, game) => n + (game.videos?.length || 0), 0)}개 영상`);
