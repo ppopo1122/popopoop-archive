@@ -3,6 +3,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { exportArchive } from '../src/export.mjs';
 import { mergeCatalog } from '../src/catalog.mjs';
+import { fillMissingLiveDates } from '../src/vod-dates.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = process.argv.find(arg => arg.startsWith('--source='))?.slice(9);
@@ -18,7 +19,16 @@ if (source || !process.env.GITHUB_ACTIONS) {
     catch (error) { throw new Error(`회차 읽기 실패: ${id}: ${error.message}`); }
   }
   if (!sessions.length) throw new Error('공개할 회차 데이터가 없습니다.');
-  const manual = JSON.parse(await readFile(resolve(root, 'data/manual-games.json'), 'utf8'));
+  const manualPath = resolve(root, 'data/manual-games.json');
+  const before = await readFile(manualPath, 'utf8');
+  const manual = JSON.parse(before);
+  const dates = await fillMissingLiveDates(manual.entries);
+  for (const warning of dates.warnings) console.warn(warning);
+  if (JSON.stringify(manual.entries) !== JSON.stringify(dates.entries)) {
+    if (await readFile(manualPath, 'utf8') !== before) throw new Error('영상 기록이 수정 중입니다. 다시 업데이트해주세요.');
+    manual.entries = dates.entries;
+    await writeFile(manualPath, `${JSON.stringify(manual, null, 2)}\n`);
+  }
   await writeFile(dataPath, `${JSON.stringify(mergeCatalog(exportArchive(sessions), manual.entries), null, 2)}\n`);
 }
 const data = JSON.parse(await readFile(dataPath, 'utf8'));
