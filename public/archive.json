@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:34:53.043Z",
+  "updatedAt": "2026-12-16T14:38:33.696Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
@@ -51,7 +51,13 @@
         }
       ],
       "recordType": "review",
-      "videos": []
+      "videos": [
+        {
+          "title": "1편",
+          "url": "https://vod.sooplive.com/player/215203133?change_second=4369",
+          "liveDate": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "steam-359510",
@@ -898,6 +904,46 @@
       ],
       "recordType": "review",
       "videos": []
+    },
+    {
+      "id": "steam-4197610",
+      "title": "Librarian: Tidy Up the Arcane Library!",
+      "steamUrl": "https://store.steampowered.com/app/4197610/Librarian_Tidy_Up_the_Arcane_Library/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197610/header.jpg",
+      "media": [],
+      "tagline": "다시보기로 남긴 플레이 기록",
+      "summary": "",
+      "genres": [
+        "정리",
+        "청소"
+      ],
+      "players": "",
+      "price": "",
+      "releaseDate": "",
+      "steamRating": "",
+      "tier": "",
+      "recordType": "video",
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/197271973?change_second=8369",
+          "liveDate": "2026-05-31"
+        }
+      ],
+      "reviews": [
+        {
+          "id": "2026-05-31",
+          "date": "2026-05-31",
+          "episode": "",
+          "tier": "",
+          "scores": null,
+          "score": null,
+          "oneLine": "",
+          "body": "",
+          "playTime": "",
+          "recommend": ""
+        }
+      ]
     }
   ]
 }

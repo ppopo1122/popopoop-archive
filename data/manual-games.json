@@ -21,6 +21,43 @@
           "liveDate": "2026-12-03"
         }
       ]
+    },
+    {
+      "id": "6bea90e4-66c8-46b6-b598-90a09172aeb0",
+      "targetId": "steam-4731230",
+      "title": "끝나지않는NowLoading",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "1편",
+          "url": "https://vod.sooplive.com/player/215203133?change_second=4369",
+          "liveDate": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "6aad8b07-1ef3-434b-a54b-5012f629123d",
+      "targetId": "",
+      "title": "Librarian: Tidy Up the Arcane Library!",
+      "steamUrl": "https://store.steampowered.com/app/4197610/Librarian_Tidy_Up_the_Arcane_Library/",
+      "image": "",
+      "playedAt": "2026-05-31",
+      "summary": "",
+      "genres": [
+        "정리",
+        "청소"
+      ],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/197271973?change_second=8369",
+          "liveDate": "2026-05-31"
+        }
+      ]
     }
   ]
 }
