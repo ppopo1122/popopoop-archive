@@ -1,11 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:40:13.687Z",
+  "updatedAt": "2026-12-16T14:54:27.453Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
   },
   "games": [
+    {
+      "id": "steam-4150720",
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "steamUrl": "https://store.steampowered.com/app/4150720/",
+      "tagline": "나를 존나 사랑하는 미소녀 악마랑 술다이",
+      "summary": "지옥의 술집 ‘판데모니움’에서 눈앞의 악마 팜과 목숨을 건 술게임을 시작한다.\n\n테이블에는 도수가 공개되지 않은 술잔 3개가 놓이고, 둘이 번갈아 하나씩 골라 마신다.\n\n먼저 만취해서 토하면 패배.\n\n문제는 상대가 그냥 술 잘 마시는 악마가 아니라, 당신을 죽여서라도 영원히 함께하고 싶어 하는 악마라는 것.\n\n술을 마시면 취하기만 하는 게 아니라 ‘만취 트릭’이라는 특수 능력을 얻는다. 술의 도수를 미리 확인하거나, 상대에게 두 잔을 먹이거나, 취한 수치를 두 배로 만드는 등 원래 있던 술게임 규칙을 점점 박살낼 수 있다.\n\n심지어 강한 기술을 쓰려면 어느 정도 취해 있어야 해서, 살려고 술을 피하는 게 아니라 강해지려고 일부러 독한 술을 마셔야 하는 상황도 생긴다.\n\n그리고 팜이 술을 세 번 마실 때마다 이번에는 악마 쪽에서 새로운 룰을 추가한다.\n\n그렇게 서로 술 먹이고 반칙 쓰고 룰 바꾸다가, 먼저 상대를 토하게 만들면 승리.\n\n정확히는 악마가 영혼까지 토하게 만들어야 한다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4/ss_4a7e5afcd338d786241a08a8bfb7ebeabec2ffd4.1920x1080.jpg?t=1796777147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d/ss_48edaab1d821ef2e8ffc3e233363ceb6b3c04a5d.1920x1080.jpg?t=1796777147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/f354b24b2641c24ef45b396f5da6b117ed872d6a/ss_f354b24b2641c24ef45b396f5da6b117ed872d6a.1920x1080.jpg?t=1796777147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/e9051c7be3d5b8b7ccdc05518d3e278fc575485f/ss_e9051c7be3d5b8b7ccdc05518d3e278fc575485f.1920x1080.jpg?t=1796777147",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/c5f4cd66f44b37b84925581a9d3d5679902416d3/ss_c5f4cd66f44b37b84925581a9d3d5679902416d3.1920x1080.jpg?t=1796777147"
+      ],
+      "genres": [
+        "도박",
+        "로그라이크"
+      ],
+      "players": "싱글 플레이어",
+      "price": "₩5,600",
+      "releaseDate": "2026년 12월 8일",
+      "steamRating": "압도적으로 긍정적",
+      "tier": "C",
+      "reviews": [
+        {
+          "id": "2026-12-15-001",
+          "date": "2026-12-15",
+          "episode": "20",
+          "tier": "C",
+          "scores": {
+            "fun": 5.5,
+            "quality": 5.5,
+            "stream": 5.5,
+            "value": 7.5
+          },
+          "score": 6,
+          "oneLine": "술 그만 먹을래요... 내가 졌음 줴줴이야",
+          "body": "안녕하세요 똥겜녀 포포입니다 제가 대신 먹어봤습니다.\n\n음.. 왜 멀미가 나지?\n팜 누나는 2d인데 영혼 먹으러 다닐때 멀미가 개심해져서\n술 배틀에서 진짜 취한거 같이 어지러워서 껐음\n\n쇼츠랑 캐릭터 보고 기대를 너무 많이해서 그런가\n\n솔직히 인게임에서는 큰 도파민이 없달까?\n계속 레벨이 오르고 팜 체력도 오르는데\n계속 비슷한 빌드만 가게되고\n레벨은 엄청 안 오르는데 20까지 있고\n뭔가 엔딩 까지 달려가는 느낌이 안 들어서\n좀 힘들었음\n\n근데 게임 자체는 팜누나 이쁘고 그래픽 좋고\n사운드 좋고 컨셉도 좋아서\n\n비추까진 아니고 가격도 저렴해서 할만하다?\n맛보는 정도?\n\n똥겜녀 평점 : 6.0 / 10\n등급 : C (입맛 맞는 사람만 드세요)\nSteam : 추천 👍",
+          "playTime": "2.8시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
     {
       "id": "steam-4731230",
       "title": "끝나지않는NowLoading",
@@ -911,7 +957,7 @@
       "steamUrl": "https://store.steampowered.com/app/4197610/Librarian_Tidy_Up_the_Arcane_Library/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197610/2162be8e12b6bcbf696e508a4b6297c378c33bda/header.jpg?t=1796282651",
       "media": [],
-      "tagline": "다시보기로 남긴 플레이 기록",
+      "tagline": "마법 도서관에 흩어진 책을 제자리에 정리하는 싱글 플레이 정리 게임",
       "summary": "",
       "genres": [
         "정리",

@@ -16,3 +16,4 @@
 
 .review-original-tier{display:flex;align-items:center;gap:8px;font-size:12px;color:#a99eb6;margin:-10px 0 24px;flex-wrap:wrap}.review-original-tier .tier-badge{height:22px;min-width:25px;padding:0 6px;font-size:12px}.tooltip-tier-change{font-size:11px;color:#d6b3f1;margin-top:12px}.rating-panel>p{font-size:12px}
 @media(max-width:760px){.review-original-tier{font-size:11px;gap:7px}.rating-panel>p{font-size:10px}}
+.video-record .card-quote{-webkit-line-clamp:1;min-height:24px;white-space:nowrap;text-overflow:ellipsis;display:block;overflow:hidden}

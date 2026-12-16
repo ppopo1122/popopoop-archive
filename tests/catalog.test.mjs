@@ -47,3 +47,13 @@ test('per-video live dates survive save and export, while unknown dates remain u
   assert.equal(result.games[0].videos[1].liveDate, undefined);
   assert.throws(() => normalizeEntry({ id: 'bad-date', targetId: 'steam-123', videos: [{ ...video, liveDate: '2026-02-30' }] }), /라이브 날짜/);
 });
+
+
+test('video-only card summaries preserve an editable single-line introduction', () => {
+  const result = mergeCatalog(archive, [{ id: 'intro', title: '과거 게임', tagline: '마법 도서관을 정리하는\n힐링 게임', videos: [video] }]);
+  const game = result.games.find(game => game.id === 'video-intro');
+  assert.equal(game.tagline, '마법 도서관을 정리하는 힐링 게임');
+  assert.equal(game.reviews[0].oneLine, '');
+  const fallback = mergeCatalog(archive, [{ id: 'fallback', title: '게임', summary: '직접 쓴 소개', videos: [video] }]);
+  assert.equal(fallback.games.find(game => game.id === 'video-fallback').tagline, '직접 쓴 소개');
+});

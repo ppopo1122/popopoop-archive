@@ -22,7 +22,7 @@ export function normalizeEntry(raw) {
     return { title: text(video.title) || `다시보기 ${i + 1}`, url, ...(liveDate ? { liveDate } : {}) };
   }).filter((video, index, values) => values.findIndex(item => item.url === video.url) === index);
   if (!targetId && !videos.length) throw new Error('영상 기록 게임에는 다시보기 링크를 하나 이상 추가해주세요.');
-  return { id, targetId, title: title.slice(0, 200), steamUrl, image, playedAt, summary: text(raw.summary).slice(0, 10000), genres: [...new Set((Array.isArray(raw.genres) ? raw.genres : []).map(text).filter(Boolean))].slice(0, 15), videos };
+  return { id, targetId, title: title.slice(0, 200), steamUrl, image, playedAt, tagline: text(raw.tagline).replace(/\s+/g, ' ').slice(0, 200), summary: text(raw.summary).slice(0, 10000), genres: [...new Set((Array.isArray(raw.genres) ? raw.genres : []).map(text).filter(Boolean))].slice(0, 15), videos };
 }
 
 export function mergeCatalog(archive, entries = []) {
@@ -40,7 +40,7 @@ export function mergeCatalog(archive, entries = []) {
     result.games.push({
       id: steamId ? `steam-${steamId}` : `video-${entry.id}`, title: entry.title, steamUrl: entry.steamUrl,
       image: entry.image, media: [],
-      tagline: '다시보기로 남긴 플레이 기록', summary: entry.summary, genres: entry.genres,
+      tagline: entry.tagline || entry.summary.replace(/\s+/g, ' ').slice(0, 200) || '다시보기로 남긴 플레이 기록', summary: entry.summary, genres: entry.genres,
       players: '', price: '', releaseDate: '', steamRating: '', tier: '', recordType: 'video', videos: entry.videos,
       // A video record has no inferred review, recommendation or rating.
       reviews: [{ id: entry.playedAt || '', date: entry.playedAt, episode: '', tier: '', scores: null, score: null, oneLine: '', body: '', playTime: '', recommend: '' }],
