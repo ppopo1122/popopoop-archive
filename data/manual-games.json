@@ -59,6 +59,24 @@
         }
       ],
       "tagline": "마법 도서관에 흩어진 책을 제자리에 정리하는 싱글 플레이 정리 게임"
+    },
+    {
+      "id": "425baf3c-b2a6-4275-a589-ce37da94d9d0",
+      "targetId": "steam-4150720",
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/215424599?change_second=38641",
+          "liveDate": "2026-12-15"
+        }
+      ]
     }
   ]
 }
