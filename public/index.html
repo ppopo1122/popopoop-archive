@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13141b">
+  <meta name="description" content="포포가 직접 플레이하고 남긴 게임 티어표와 솔직한 리뷰. 평점, 장르, 플레이 시간으로 다음 게임을 찾아보세요.">
+  <title>똥겜녀 아카이브 · 포포의 게임 티어표와 리뷰</title>
+  <link rel="icon" href="./assets/logo.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 이동</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="#tier" aria-label="똥겜녀 아카이브 홈"><img src="./assets/logo.png" alt="" width="54" height="44"><span>똥겜녀<span class="brand-sub">GAME ARCHIVE</span></span></a>
+    <nav aria-label="주 메뉴"><a href="#tier" data-nav="tier">티어표</a><a href="#games" data-nav="games">전체 게임<span id="nav-count"></span></a><a href="#about" data-nav="about">아카이브 소개</a></nav>
+    <span class="header-note">제가 대신 먹어봤습니다.</span>
+  </div></header>
+  <main id="content" tabindex="-1"><div class="loading">게임 기록을 불러오고 있어요…</div></main>
+  <footer><a class="footer-brand" href="#tier">똥겜녀 <span>ARCHIVE</span></a><p>여러분은 고르기만 하세요. 게임은 제가 대신 먹어드립니다.</p><small>포포의 직접 플레이 기록 · <span id="update-date"></span><br>게임 이미지 및 상표의 권리는 각 권리자에게 있습니다.</small></footer>
+  <div id="tooltip" class="game-tooltip" role="tooltip" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
