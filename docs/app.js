@@ -16,7 +16,7 @@ const gameHref = game => `#game/${encodeURIComponent(game.id)}`;
 const recommend = review => review.recommend.includes('비추천') ? '비추천' : review.recommend.includes('추천') ? '추천' : '미기록';
 const time = raw => /^\d+(\.\d+)?$/.test(raw) ? `${raw}시간` : raw || '미기록';
 let data;
-let profile = { name: "포포", description: "게임을 대신 먹어주는 여자", avatar: "./assets/logo.png", stationUrl: "https://www.sooplive.com/station/sunza1122" };
+let profile = { name: "포포", description: "똥겜 대신 먹어주는 여자", avatar: "./assets/logo.png", stationUrl: "https://www.sooplive.com/station/sunza1122" };
 let filter = { q: '', tier: '', genre: '', recommend: '', type: '', sort: 'latest' };
 let listReturn = '#games';
 let toastTimer;
