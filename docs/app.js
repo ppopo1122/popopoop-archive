@@ -14,6 +14,7 @@ const gameHref = game => `#game/${encodeURIComponent(game.id)}`;
 const recommend = review => review.recommend.includes('비추천') ? '비추천' : review.recommend.includes('추천') ? '추천' : '미기록';
 const time = raw => /^\d+(\.\d+)?$/.test(raw) ? `${raw}시간` : raw || '미기록';
 let data;
+let profile = { name: "포포", description: "게임을 대신 먹어주는 여자", avatar: "./assets/logo.png" };
 let filter = { q: '', tier: '', genre: '', recommend: '', sort: 'latest' };
 let listReturn = '#games';
 let toastTimer;
@@ -33,8 +34,8 @@ function renderTier() {
   const games = data.games;
   const recent = games.slice(0, 3);
   const reviewedCount = games.filter(game => game.reviews.some(review => review.body)).length;
-  const hero = games.find(game => game.tier === 'SS') || games[0];
-  app.innerHTML = `<section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="pink-line"></span>POPO'S GAME ARCHIVE</div><h1>게임은 제가 먹고,<br><em>선택은 여러분이.</em></h1><p>직접 해보고, 솔직하게 남겼습니다.<br>인생 맛집부터 수상한 한 접시까지. 포포의 게임 기록.</p><div class="hero-actions"><a class="button primary" href="#games">내 취향의 게임 찾기</a><a class="text-link" href="#tier-list">티어표 둘러보기</a></div><div class="hero-stats"><div><b>${games.length}<span>개</span></b><small>플레이한 게임</small></div><div><b>${reviewedCount}<span>개</span></b><small>직접 쓴 리뷰</small></div><div><b>${games.filter(game => ['SS', 'S'].includes(game.tier)).length}<span>개</span></b><small>S 이상 추천작</small></div></div></div><a class="hero-feature" href="${gameHref(hero)}"><div class="feature-image">${image(hero, '', true)}<span class="feature-pick">POPO'S PICK</span></div><div class="feature-copy">${badge(hero.tier)}<div><small>포포가 고른 인생 맛집</small><h2>${esc(hero.title)}</h2><p>“${esc(reviewOf(hero).oneLine)}”</p></div><strong>${score(reviewOf(hero))}<small>/ 10</small></strong></div></a></section>
+  const hero = [...games].sort((a, b) => reviewOf(b).id.localeCompare(reviewOf(a).id))[0];
+  app.innerHTML = `<section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="pink-line"></span>POPO'S GAME ARCHIVE</div><h1>게임은 제가 먹고,<br><em>선택은 여러분이.</em></h1><p>직접 해보고, 솔직하게 남겼습니다.<br>인생 맛집부터 수상한 한 접시까지. 포포의 게임 기록.</p><div class="hero-actions"><a class="button primary" href="#games">내 취향의 게임 찾기</a><a class="text-link" href="#tier-list">티어표 둘러보기</a></div><div class="hero-stats"><div><b>${games.length}<span>개</span></b><small>플레이한 게임</small></div><div><b>${reviewedCount}<span>개</span></b><small>직접 쓴 리뷰</small></div><div><b>${games.filter(game => ['SS', 'S'].includes(game.tier)).length}<span>개</span></b><small>S 이상 추천작</small></div></div></div><div class="hero-feature latest-feature"><div class="creator-profile"><img class="creator-avatar" src="${esc(profile.avatar)}" alt="${esc(profile.name)} 프로필" width="72" height="72"><div><span class="eyebrow">PLAYED BY POPO</span><strong>${esc(profile.name)}</strong><p>${esc(profile.description)}</p></div><span class="creator-signature">제가 대신<br>먹어봤습니다.</span></div><a class="latest-game-link" href="${gameHref(hero)}"><div class="feature-image">${image(hero, '', true)}<span class="feature-pick">가장 최근에 플레이했어요</span></div><div class="feature-copy">${badge(hero.tier)}<div><small>${date(reviewOf(hero).date)} · EP.${esc(reviewOf(hero).episode)}</small><h2>${esc(hero.title)}</h2><p>“${esc(reviewOf(hero).oneLine)}”</p></div><strong>${score(reviewOf(hero))}<small>/ 10</small></strong></div></a></div></section>
   <section id="tier-list" class="tier-section"><div class="section-heading"><div><span class="eyebrow">THE TIER LIST</span><h2>한눈에 보는 포포의 입맛</h2><p>게임을 누르면 평점과 전체 리뷰를 볼 수 있어요.</p></div><span class="small-note">티어는 포포의 주관적인 평가입니다.</span></div><div class="tier-board">${tierOrder.map(tier => {
     const entries = games.filter(game => game.tier === tier);
     return `<div class="tier-row" data-tier="${tier}"><a class="tier-label" href="#games?tier=${tier}" aria-label="${tier} 등급 게임 모두 보기"><strong>${tier}</strong><span>${tiers[tier][0]}<small>${entries.length} GAMES</small></span></a><div class="tier-content">${entries.length ? entries.map(game => card(game, { compact: true })).join('') : '<span class="tier-empty">아직 이 등급의 게임은 없어요.</span>'}</div></div>`;
@@ -128,6 +129,7 @@ try {
   const response = await fetch('./archive.json');
   if (!response.ok) throw new Error('게임 기록을 불러오지 못했습니다.');
   data = await response.json();
+  try { const config = await fetch('./profile.json').then(response => response.ok ? response.json() : {}); profile = { ...profile, ...config }; if (!/^\.\/assets\/[\w.-]+$/.test(profile.avatar)) profile.avatar = './assets/logo.png'; } catch {}
   document.querySelector('#nav-count').textContent = data.games.length;
   document.querySelector('#update-date').textContent = `업데이트 ${date(new Date(data.updatedAt).toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }))}`;
   route();
