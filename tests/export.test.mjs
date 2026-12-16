@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { exportArchive } from '../src/export.mjs';
+import { exportArchive, originalReviewTier } from '../src/export.mjs';
 
 const game = { id: 'g', title: 'Test Game', steamAppId: '123', media: ['https://example.com/image.jpg'], genre: '퍼즐 / 추리', rating: '매우 긍정적' };
 const scores = { fun: 8, quality: 9, stream: 6, value: 7 };
@@ -35,6 +35,23 @@ test('latest tier placement overrides the original tier without fabricating anot
   assert.equal(output.games[0].tier, 'SS');
   assert.equal(output.games[0].reviews.length, 1);
   assert.equal(output.games[0].reviews[0].score, 7.5);
+  assert.equal(output.games[0].reviews[0].tier, 'A');
+});
+
+test('a review footer preserves the original B grade when a saved board now says A', () => {
+  const s = structuredClone(state);
+  s.reviewText = '재미있게 플레이했습니다.\n\n등급 : B (먹을만해요)\nSteam : 추천';
+  s.tierHistory[0].tier = 'A';
+  const output = exportArchive([{ id: '2026-01-01-001', state: s }]);
+  assert.equal(output.games[0].tier, 'A');
+  assert.equal(output.games[0].reviews[0].tier, 'B');
+  assert.equal(output.games[0].reviews[0].body, s.reviewText);
+});
+
+test('original evaluation fallback does not use prose or current placement as a review grade', () => {
+  assert.equal(originalReviewTier({ ...state, reviewText: '다른 게임은 등급 : F 이지만 이 게임은 좋았다.' }, state.tierHistory[0]), 'A');
+  assert.equal(originalReviewTier({ ...state, tier: 'B', reviewText: '', tierHistory: [{ ...state.tierHistory[0], tier: 'A' }] }, state.tierHistory[0]), 'B');
+  assert.equal(originalReviewTier({ reviewText: '', tierHistory: [] }, { ...state.tierHistory[0], tier: 'SS' }), '');
 });
 
 test('multiple playthroughs remain grouped and latest review is first', () => {

@@ -10,6 +10,17 @@ const scoresOf = raw => {
     ? Object.fromEntries(entries.map(([key, value]) => [key, Number(value)])) : null;
 };
 
+export function originalReviewTier(state, item) {
+  // A later placement must never overwrite the grade in an already-written review.
+  // Only explicit grade lines count; mentions of other games inside prose do not.
+  const written = [...text(state.reviewText).matchAll(/^\s*(?:등급|최종\s*등급|티어)\s*[:：]\s*(SS|S|A|B|C|D|F)(?=\s|\(|$)/gim)].at(-1)?.[1]?.toUpperCase();
+  if (TIERS.includes(written)) return written;
+  const winnerMatches = state.winnerId === item.gameId;
+  if (winnerMatches && TIERS.includes(state.tier)) return state.tier;
+  const saved = (state.tierHistory || []).find(entry => entry.gameId === item.gameId && entry.title === item.title && (!entry.sourceSessionId || entry.sourceSessionId === item.sourceSessionId));
+  return TIERS.includes(saved?.tier) ? saved.tier : '';
+}
+
 // Explicit public fields only. No chat, account settings, candidates or server state.
 export function exportArchive(sessions, generatedAt = new Date().toISOString()) {
   const ordered = [...sessions].sort((a, b) => a.id.localeCompare(b.id));
@@ -48,7 +59,7 @@ export function exportArchive(sessions, generatedAt = new Date().toISOString()) 
     const placement = [...board].reverse().find(entry => entry.title === item.title && (!entry.sourceSessionId || entry.sourceSessionId === source));
     const review = {
       id: source, date: source.slice(0, 10), episode: text(state.brand?.episode),
-      tier: TIERS.includes(item.tier) ? item.tier : '', scores, score,
+      tier: originalReviewTier(state, item), scores, score,
       oneLine: text(item.oneLine ?? state.oneLine), body: text(state.reviewText),
       playTime: text(item.playTime ?? state.playTime), recommend: text(item.recommend ?? state.recommend),
     };
