@@ -1,11 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T03:46:52.670Z",
+  "updatedAt": "2026-12-19T11:34:49.809Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
   },
   "games": [
+    {
+      "id": "steam-5152560",
+      "title": "Quadrillion Carrots",
+      "steamUrl": "https://store.steampowered.com/app/5152560/",
+      "tagline": "로봇 노예들이랑 당근 뽑는 게임",
+      "summary": "눈앞에 펼쳐진 건 끝이 안 보이는 당근밭.\n\n처음 주어지는 장비는 아무것도 없다.\n직접 당근을 뽑아서 팔고, 그 돈으로 조금씩 더 좋은 수확 장비를 사야 한다.\n\n처음에는 맨손으로 한 뿌리씩 뽑던 사람이 갈퀴와 쇠스랑을 쓰기 시작하고, 나중에는 진공청소기로 당근을 빨아들이고 유탄발사기로 밭 자체를 폭파해서 한꺼번에 수확한다.\n\n그걸로도 부족해서 당근을 뽑는 로봇, 줍는 로봇, 상자를 나르는 로봇까지 투입하면서 내가 직접 하던 당근 노동을 통째로 자동화하게 된다. 스팀 스토어\n\n그런데 그냥 밭만 싹 밀면 끝나는 것도 아니다.\n\n도망다니다 다시 땅속으로 숨어버리는 만드레이크를 잡아야 하고, 곳곳에 숨겨진 비밀과 특수 당근도 찾아야 한다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1797594402",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1797594402",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/a51b508a5a3399a073d03bf1909a762ad899edd6/ss_a51b508a5a3399a073d03bf1909a762ad899edd6.1920x1080.jpg?t=1797594402",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/fa1eb6020571b7f7573feb96242a6479e1885aed/ss_fa1eb6020571b7f7573feb96242a6479e1885aed.1920x1080.jpg?t=1797594402",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/22e97be82d3f50c29961460f9dcb45e91e17a3d6/ss_22e97be82d3f50c29961460f9dcb45e91e17a3d6.1920x1080.jpg?t=1797594402",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/2b4fd21cf36856b340a9f44fb4361f207345f1da/ss_2b4fd21cf36856b340a9f44fb4361f207345f1da.1920x1080.jpg?t=1797594402",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/3228d17f43e8ec2db89bc4422066035c3215ff9b/ss_3228d17f43e8ec2db89bc4422066035c3215ff9b.1920x1080.jpg?t=1797594402"
+      ],
+      "genres": [
+        "인크리멘탈",
+        "시뮬레이션",
+        "탐험"
+      ],
+      "players": "싱글 플레이어",
+      "price": "₩6,700",
+      "releaseDate": "2026년 12월 3일",
+      "steamRating": "매우 긍정적",
+      "tier": "A",
+      "reviews": [
+        {
+          "id": "2026-12-19-001",
+          "date": "2026-12-19",
+          "episode": "22",
+          "tier": "A",
+          "scores": {
+            "fun": 8,
+            "quality": 9,
+            "stream": 5.5,
+            "value": 7
+          },
+          "score": 7.4,
+          "oneLine": "노예들이 귀엽고 유탄이 맛있어요",
+          "body": "똥겜 대신 먹어주는 똥겜녀 포포입니다. 제가 대신 먹어봤습니다.\n\n초반에 당근 뽑는 게 좀 많이 졸리고 제일 벽임\n\n근데 업그레이드 제대로 빠딱빠닥하고 도구 바로 사고 루트 잘 타면 금방 깰 거 같아요\n\n리뷰에 해도 해도 끝이 안 난다고 플탐 길다해서 걱정했는데\n진엔딩 보려고 30분 정도 더 한 거 말고는\n6시간 반 정도 걸렸고\n\n이정도면 그냥 하루 하고 치울만한 양?\n\n가끔 로봇이 멍청해지거나 멍때리는 애들이 있는데\n옆에 당근 있는데도\n그래도 그정도는 좀 조절해주면 다시 움직여서 참을 만했음\n\n그리고 약간 이런 류 게임에서 불편함을 느낄만한 요소들을 최대한 없애려고한 게 느껴져서 좋았어요\n시스템적으로나 스킬이나 도구 등등에서?\n\n플레이하는 동안 불쾌함은 거의 없었고\n다만 벽화 의미 해석 좀.. 해주세요..\n궁금해요...\n\n보물이랑 숨겨진 이스터에그가 많아서\n청소보단 모험에 가까운 느낌이였고\n\n모험 좋아해서 굿~\n\n암튼 보물이랑 이스터에그 더 알고 싶은데...\n못 찾아서 포기~\n\n엔딩도 두개인데\n진엔딩 좀 감동적임\n\n우리 노예 아가들 고맙다....\n\n내가 너무 부려먹어서 미안하다\n\n암튼 추천~~~ 재미가 있었다~\n\n똥겜녀 평점 : 7.4 / 10\n등급 : A ( 맛있어요 )\nSteam : 추천 👍",
+          "playTime": "6.9시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
     {
       "id": "steam-5266240",
       "title": "Potato Please",
