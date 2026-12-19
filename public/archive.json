@@ -1,11 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:19:00.617Z",
+  "updatedAt": "2026-12-19T03:42:36.883Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
   },
   "games": [
+    {
+      "id": "steam-5266240",
+      "title": "Potato Please",
+      "steamUrl": "https://store.steampowered.com/app/5266240/",
+      "tagline": "감자만 계속 깎는 게임",
+      "summary": "국가가 당신에게 아주 중요한 임무를 맡겼다.\n\n군인들이 배고프니까 감자를 깎아라.\n\n눈앞에는 칼 하나, 물통 하나, 그리고 끝이 안 보이는 감자 더미가 있다.\n\n처음에는 진짜 감자를 하나씩 손으로 집어 물리엔진으로 껍질을 얇게 깎고, 다 깎은 감자를 물통에 던져 넣어야 한다. 많이 깎을수록 돈과 업그레이드를 얻고, 좋은 칼과 감자칼을 사고, 운반량을 늘리고, 점점 더 큰 기계를 들여놓는다.\n\n그러다 어느 순간 감자 깎기 게임이 감자 처리 공장 자동화 게임으로 변한다. Steam 스토어\n\n그런데 감자만 깎고 있으면 끝나는 게임도 아니다.\n\n작업 도중 가족에게 편지가 오고, 감자 속에서는 저항군이 숨겨놓은 비밀 메시지까지 발견된다.\n\n그 편지를 국가에 신고할지 숨길지, 굶고 있는 사람들에게 감자를 나눠줄지 명령대로 군대에 전부 보낼지 같은 선택이 끼어들면서, 그냥 힐링 노동게임 같았던 분위기가 점점 《Papers, Please》 같은 디스토피아 노동게임으로 바뀐다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/6e64e2135375ddf7752b8eec770c07ae3db718c1/header_alt_assets_0.jpg?t=1797358832",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/6e64e2135375ddf7752b8eec770c07ae3db718c1/header_alt_assets_0.jpg?t=1797358832",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/e570cff7a205de985b4cf4be1227a844daeba913/ss_e570cff7a205de985b4cf4be1227a844daeba913.1920x1080.jpg?t=1797358832",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/ba165529f1e1e51617e4f7d77e4002848dd16cb0/ss_ba165529f1e1e51617e4f7d77e4002848dd16cb0.1920x1080.jpg?t=1797358832",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/8092eb01f00c8904619d69b36b410e62a99a464d/ss_8092eb01f00c8904619d69b36b410e62a99a464d.1920x1080.jpg?t=1797358832",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/417c17c016cfdf5d4485657ace9710e4cff7a0b7/ss_417c17c016cfdf5d4485657ace9710e4cff7a0b7.1920x1080.jpg?t=1797358832",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/013c1d7c7004ea8b36c9c2a0492da94b08c9c905/ss_013c1d7c7004ea8b36c9c2a0492da94b08c9c905.1920x1080.jpg?t=1797358832"
+      ],
+      "genres": [
+        "인크리멘탈",
+        "시뮬레이션",
+        "자동화"
+      ],
+      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
+      "price": "₩11,000",
+      "releaseDate": "2026년 11월 3일",
+      "steamRating": "매우 긍정적",
+      "tier": "B",
+      "reviews": [
+        {
+          "id": "2026-12-17-001",
+          "date": "2026-12-17",
+          "episode": "21",
+          "tier": "B",
+          "scores": {
+            "fun": 8.5,
+            "quality": 7,
+            "stream": 6.5,
+            "value": 6.5
+          },
+          "score": 7.1,
+          "oneLine": "감자깎는 게임인줄 알았는데 감자 포대만 겁나 날랐다..",
+          "body": "똥겜녀 포포입니다 제가 대신 먹어봤습니다.\n\n10만개 정도인데\n감자 1개 1개 깎으면서.. 어떻게 다 깎지.. 하다가\n결국엔 자동화가 되버리면 수월하긴합니다\n\n근데 생각보다 감자깎는 시간이 짧고 자동화가 비중이 더 커진 느낌이라 감자 깎는 도파민이 더 길었으면 좋았을 듯?\n\n그래도 완전 후반부엔 속도도 빠르고 자동화되서 할게 오히려 없긴했음\n\n그리고 아들놈아... 왜자꾸 돈 달라고하냐.. 내 입에 풀칠하기도 힘든데...\n\n그래도 마지막 100원은 줘서 마음이 놓였다....\n\n스토리가 약간 살짝? 아쉽다?\n\n엄청 임팩트있는 스토리까진 아닌듯?\n엔딩도 좀 아쉬운데 3개 다 볼 수 있게 해줘서 감사합니다..\n\n다른 친구보니 스토리가 뭐가 뭔지도 모르던데\n스토리에 좀 더 몰입할 수 있을만한 뭔가 없었을까?\n\n그래도 거의 5시간 순삭해서 재밌게 플레이 했습니다\n추천~~~\n\n\n똥겜녀 평점 : 7.1 / 10\n등급 : B (먹을만해요)\nSteam : 추천 👍",
+          "playTime": "5.6시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
     {
       "id": "steam-4150720",
       "title": "PUKEY GODDESS SHOT TRICK",
