@@ -77,6 +77,24 @@
           "liveDate": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "68439822-056e-4abf-bcea-25d6f55a7f14",
+      "targetId": "steam-5266240",
+      "title": "Potato Please",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/215593261?change_second=11948",
+          "liveDate": "2026-12-17"
+        }
+      ]
     }
   ]
 }
