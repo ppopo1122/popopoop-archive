@@ -1,11 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:40:06.145Z",
+  "updatedAt": "2026-12-21T16:21:33.047Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
   },
   "games": [
+    {
+      "id": "steam-5279840",
+      "title": "SCRAPSCRAP",
+      "steamUrl": "https://store.steampowered.com/app/5279840/",
+      "tagline": "로봇이 되서 지구를 청소하자",
+      "summary": "인류는 오래전에 지구를 떠났다.\n\n남은 건 산처럼 쌓인 인간들의 쓰레기와, 그것을 치우라는 임무 하나만 받은 로봇.\n\n처음에는 정말 단순하다.\n\n낡은 컴퓨터, TV, 자동차, 스토브, 심지어 녹슨 탱크까지 돌아다니며 직접 두들겨 패서 조각조각 부순다.\n\n그렇게 모은 고철은 프레스에 집어넣어 쓰레기 블록으로 압축한다.\n\n그런데 치우려고 압축한 쓰레기를 버리는 게 아니다.\n\n다시 위로 쌓는다.\n\n쓰레기 탑이 높아질수록 지상은 깨끗해지고 업그레이드 자원을 얻는다. 그걸로 운반량을 늘리고, 더 단단한 쓰레기를 박살낼 수 있게 되고, 거대한 자석과 충격파를 해금하고, 나중에는 고물을 대신 주워오는 청소 로봇들까지 만들어 자동화한다. 업그레이드는 100개 이상이다. 스팀 상점\n\n초반에는 고철 하나씩 주워 다니던 로봇이 후반에는 쓰레기 더미 전체를 폭파하고 블랙홀까지 날려대는 수준으로 성장한다. 중간중간 폐허 속을 탐험하며 업그레이드용 퍼즐도 풀어야 한다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a4604e87f209176e8dedf5023dda85afe6254203/ss_a4604e87f209176e8dedf5023dda85afe6254203.1920x1080.jpg?t=1797610452"
+      ],
+      "genres": [
+        "인크리멘탈",
+        "청소",
+        "시뮬레이션"
+      ],
+      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
+      "price": "₩8,950",
+      "releaseDate": "2026년 12월 1일",
+      "steamRating": "압도적으로 긍정적",
+      "tier": "A",
+      "reviews": [
+        {
+          "id": "2026-12-21-001",
+          "date": "2026-12-21",
+          "episode": "23",
+          "tier": "A",
+          "scores": {
+            "fun": 8,
+            "quality": 8,
+            "stream": 7.5,
+            "value": 7
+          },
+          "score": 7.6,
+          "oneLine": "로봇이 고철 모아서 청소하는데 업그레이드가 마싯다",
+          "body": "똥겜 대신 먹어주는 여자 포포입니다 제가 대신 먹어봤습니다.\n\n처음엔 답답한데 점점 배터리 업그레이드 하면서 \n훅훅 자동화가 이루어지는 게 도파민이 지림\n\n스캔 형식도 맵에 표시되고 하는 게 신박했고 근데 나는 실수...? 로 보물 하나를 마지막까지 못 찾아서\n왜 스캔이 안 된건지 모르겠지만.. 넘 작아서 그랬는지\n마지막 엔딩때 나오는 줄 알고 계속 찾아다님 ㅎㅎ\n\n걍 로봇한테 맡기고 바깥일 하러 다니면 되서\n난이도나 불쾌함은 낮은 게임\n\n점점 지구가 깨끗해지고 공기가 맑아지고\n풀이 자라는 게 힐링됨\n\n나중엔 거의 날아다니듯이 이동해서 시원해씀\n\n암튼 재미가 있었다~~\n\n추천~\n\n똥겜녀 평점 : 7.6 / 10\n등급 : A ( 맛있어요 )\nSteam : 추천 👍",
+          "playTime": "3.9시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
+    {
+      "id": "steam-1859280",
+      "title": "7 Days to End with You",
+      "steamUrl": "https://store.steampowered.com/app/1859280/",
+      "tagline": "말 안 통하는 여자랑 7일동안 같이 살기",
+      "summary": "눈을 뜨니 처음 보는 방.\n\n그리고 처음 보는 사람이 당신에게 무언가를 말하고 있다.\n\n문제는 단 한마디도 알아들을 수 없다는 것.\n\n기억을 잃은 주인공은 주변 물건이 뭔지는 알지만, 이 세계의 언어만 완전히 잊어버렸다. 상대방이 하는 말도 처음 보는 문자로만 표시된다. AUTOMATON\n\n그래서 플레이어가 직접 언어를 배워야 한다.\n\n상대가 컵을 가리키면서 어떤 단어를 말했다면\n“이게 물인가? 컵인가? 마시라는 건가?” 하고 상황을 보고 뜻을 추측한다.\n\n그리고 단어장에 내가 생각한 뜻을 직접 적어 넣는다.\n\n한번 적어놓은 뜻은 이후 같은 단어가 나올 때 그대로 표시되기 때문에, 처음에는 정체불명의 기호였던 대화가 조금씩 사람 말처럼 읽히기 시작한다. AUTOMATON\n\n그렇게 7일 동안 방을 조사하고, 물건을 만지고, 상대방과 대화하면서\n\n이 사람은 누구인지,\n나는 왜 여기 있는지,\n우리는 무슨 관계였는지\n\n조금씩 알아내게 된다.\n\n그런데 가장 재밌는 건 내가 단어를 어떻게 해석했느냐에 따라 같은 장면도 전혀 다른 이야기처럼 보일 수 있다는 것.\n\n공식 설명부터 아예 “이 이야기는 당신의 해석으로 완성된다\"고 말한다. 한 번에 전부 이해하기 어렵기 때문에 여러 회차를 반복하면서 언어와 사건을 다시 해석하는 구조다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/header.jpg?t=1787026710",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/header.jpg?t=1787026710",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/ss_edcbdf4320bc1d2145acb6e0e0873d355905a443.1920x1080.jpg?t=1787026710",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/ss_0b34acd0b855dda6f8a289987bf4cbacf5affa1e.1920x1080.jpg?t=1787026710",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/ss_a87e04ee0d957db2e05d4b7d81f94241db4f454f.1920x1080.jpg?t=1787026710",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/ss_813ce63bbcd8307f921365ae8e0e61a7142224e7.1920x1080.jpg?t=1787026710",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859280/ss_d361fabaa8091277dc0c1ae971adaba2230abbf9.1920x1080.jpg?t=1787026710"
+      ],
+      "genres": [
+        "언어해독",
+        "퍼즐",
+        "비주얼 노벨",
+        "인디"
+      ],
+      "players": "싱글 플레이어",
+      "price": "₩6,230",
+      "releaseDate": "2022년 2월 6일",
+      "steamRating": "매우 긍정적",
+      "tier": "A",
+      "reviews": [
+        {
+          "id": "2026-12-21-002",
+          "date": "2026-12-21",
+          "episode": "24",
+          "tier": "A",
+          "scores": {
+            "fun": 8.5,
+            "quality": 9,
+            "stream": 7,
+            "value": 7.5
+          },
+          "score": 8,
+          "oneLine": "1회차는 진짜 답답해 죽을 거 같은데 단어가 딱 맞으면 너무 행복해서 게임을 끌 수가 없어요",
+          "body": "안녕하세요 똥겜녀 포포입니다. 제가 대신 먹어봤습니다.\n\n예전부터 하고 싶었는데 엄두가 안 나서 못 하다가\n1시간 정도만 할까 생각이 들어서\n\n켰다가 5시간을 했습니다\n\n처음엔 전부다 무슨 말인지 하나도 추측도 어렵고 맞추기도 어려워서 힘들었는데\n1회차는 해야지 싶어서 하다가\n2회차, 3회차 부터 갑자기 조금씩 단어가 딱 들어 맞으니까\n도저히 게임을 끌 수가 없었습니다....\n\n게임 꿀팁이 있긴해도 그런 방식으로 맞추는 게 생각보다 어렵구요...\n\n전 사실 진엔딩까지 봤지만..\n모르는 단어가 몇개 남아있었습니다..\n\n엄청 중요한 단어 몇개만 알고 있어도 엔딩은 볼 수는 있을 거 같아요\n\n대신에 몰입이 덜 되겠죠? ㅋㅎ\n\n그냥 전부 다 끼워 맞춰 봅시다\n\n진엔딩 생각보다 감동적이고 해석 보니\n먼가 좋네요\n\n생각보다 숨겨진 내용이 좀 있어서\n\n엔딩 다 보고 해석 찾아보시면 좋을 거 같아요\n\n재밌었다!!\n\n추천~~\n\n똥겜녀 평점 : 8.0 / 10\n등급 : A ( 맛있어요 )\nSteam : 추천 👍",
+          "playTime": "4.9시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
     {
       "id": "steam-5152560",
       "title": "Quadrillion Carrots",
