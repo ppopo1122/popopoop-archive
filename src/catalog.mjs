@@ -46,6 +46,6 @@ export function mergeCatalog(archive, entries = []) {
       reviews: [{ id: entry.playedAt || '', date: entry.playedAt, episode: '', tier: '', scores: null, score: null, oneLine: '', body: '', playTime: '', recommend: '' }],
     });
   }
-  result.games.sort((a, b) => b.reviews[0].date.localeCompare(a.reviews[0].date));
+  result.games.sort((a, b) => b.reviews[0].date.localeCompare(a.reviews[0].date) || (b.reviews[0].id || "").localeCompare(a.reviews[0].id || ""));
   return result;
 }

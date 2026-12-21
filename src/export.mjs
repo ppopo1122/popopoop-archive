@@ -78,6 +78,6 @@ export function exportArchive(sessions, generatedAt = new Date().toISOString()) 
   return {
     schemaVersion: 1, updatedAt: generatedAt,
     brand: { title: text(latest.brand?.title) || '똥겜녀', subtitle: '포포가 직접 해보고 남긴 게임 기록' },
-    games: [...games.values()].sort((a, b) => b.reviews[0].date.localeCompare(a.reviews[0].date)),
+    games: [...games.values()].sort((a, b) => b.reviews[0].id.localeCompare(a.reviews[0].id)),
   };
 }

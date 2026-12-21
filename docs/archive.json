@@ -1,58 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T16:21:33.047Z",
+  "updatedAt": "2026-12-21T16:23:24.528Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
   },
   "games": [
-    {
-      "id": "steam-5279840",
-      "title": "SCRAPSCRAP",
-      "steamUrl": "https://store.steampowered.com/app/5279840/",
-      "tagline": "로봇이 되서 지구를 청소하자",
-      "summary": "인류는 오래전에 지구를 떠났다.\n\n남은 건 산처럼 쌓인 인간들의 쓰레기와, 그것을 치우라는 임무 하나만 받은 로봇.\n\n처음에는 정말 단순하다.\n\n낡은 컴퓨터, TV, 자동차, 스토브, 심지어 녹슨 탱크까지 돌아다니며 직접 두들겨 패서 조각조각 부순다.\n\n그렇게 모은 고철은 프레스에 집어넣어 쓰레기 블록으로 압축한다.\n\n그런데 치우려고 압축한 쓰레기를 버리는 게 아니다.\n\n다시 위로 쌓는다.\n\n쓰레기 탑이 높아질수록 지상은 깨끗해지고 업그레이드 자원을 얻는다. 그걸로 운반량을 늘리고, 더 단단한 쓰레기를 박살낼 수 있게 되고, 거대한 자석과 충격파를 해금하고, 나중에는 고물을 대신 주워오는 청소 로봇들까지 만들어 자동화한다. 업그레이드는 100개 이상이다. 스팀 상점\n\n초반에는 고철 하나씩 주워 다니던 로봇이 후반에는 쓰레기 더미 전체를 폭파하고 블랙홀까지 날려대는 수준으로 성장한다. 중간중간 폐허 속을 탐험하며 업그레이드용 퍼즐도 풀어야 한다.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
-      "media": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.1920x1080.jpg?t=1797610452",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.1920x1080.jpg?t=1797610452",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.1920x1080.jpg?t=1797610452",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.1920x1080.jpg?t=1797610452",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a4604e87f209176e8dedf5023dda85afe6254203/ss_a4604e87f209176e8dedf5023dda85afe6254203.1920x1080.jpg?t=1797610452"
-      ],
-      "genres": [
-        "인크리멘탈",
-        "청소",
-        "시뮬레이션"
-      ],
-      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
-      "price": "₩8,950",
-      "releaseDate": "2026년 12월 1일",
-      "steamRating": "압도적으로 긍정적",
-      "tier": "A",
-      "reviews": [
-        {
-          "id": "2026-12-21-001",
-          "date": "2026-12-21",
-          "episode": "23",
-          "tier": "A",
-          "scores": {
-            "fun": 8,
-            "quality": 8,
-            "stream": 7.5,
-            "value": 7
-          },
-          "score": 7.6,
-          "oneLine": "로봇이 고철 모아서 청소하는데 업그레이드가 마싯다",
-          "body": "똥겜 대신 먹어주는 여자 포포입니다 제가 대신 먹어봤습니다.\n\n처음엔 답답한데 점점 배터리 업그레이드 하면서 \n훅훅 자동화가 이루어지는 게 도파민이 지림\n\n스캔 형식도 맵에 표시되고 하는 게 신박했고 근데 나는 실수...? 로 보물 하나를 마지막까지 못 찾아서\n왜 스캔이 안 된건지 모르겠지만.. 넘 작아서 그랬는지\n마지막 엔딩때 나오는 줄 알고 계속 찾아다님 ㅎㅎ\n\n걍 로봇한테 맡기고 바깥일 하러 다니면 되서\n난이도나 불쾌함은 낮은 게임\n\n점점 지구가 깨끗해지고 공기가 맑아지고\n풀이 자라는 게 힐링됨\n\n나중엔 거의 날아다니듯이 이동해서 시원해씀\n\n암튼 재미가 있었다~~\n\n추천~\n\n똥겜녀 평점 : 7.6 / 10\n등급 : A ( 맛있어요 )\nSteam : 추천 👍",
-          "playTime": "3.9시간",
-          "recommend": "추천 👍"
-        }
-      ],
-      "recordType": "review",
-      "videos": []
-    },
     {
       "id": "steam-1859280",
       "title": "7 Days to End with You",
@@ -95,6 +48,53 @@
           "oneLine": "1회차는 진짜 답답해 죽을 거 같은데 단어가 딱 맞으면 너무 행복해서 게임을 끌 수가 없어요",
           "body": "안녕하세요 똥겜녀 포포입니다. 제가 대신 먹어봤습니다.\n\n예전부터 하고 싶었는데 엄두가 안 나서 못 하다가\n1시간 정도만 할까 생각이 들어서\n\n켰다가 5시간을 했습니다\n\n처음엔 전부다 무슨 말인지 하나도 추측도 어렵고 맞추기도 어려워서 힘들었는데\n1회차는 해야지 싶어서 하다가\n2회차, 3회차 부터 갑자기 조금씩 단어가 딱 들어 맞으니까\n도저히 게임을 끌 수가 없었습니다....\n\n게임 꿀팁이 있긴해도 그런 방식으로 맞추는 게 생각보다 어렵구요...\n\n전 사실 진엔딩까지 봤지만..\n모르는 단어가 몇개 남아있었습니다..\n\n엄청 중요한 단어 몇개만 알고 있어도 엔딩은 볼 수는 있을 거 같아요\n\n대신에 몰입이 덜 되겠죠? ㅋㅎ\n\n그냥 전부 다 끼워 맞춰 봅시다\n\n진엔딩 생각보다 감동적이고 해석 보니\n먼가 좋네요\n\n생각보다 숨겨진 내용이 좀 있어서\n\n엔딩 다 보고 해석 찾아보시면 좋을 거 같아요\n\n재밌었다!!\n\n추천~~\n\n똥겜녀 평점 : 8.0 / 10\n등급 : A ( 맛있어요 )\nSteam : 추천 👍",
           "playTime": "4.9시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
+    {
+      "id": "steam-5279840",
+      "title": "SCRAPSCRAP",
+      "steamUrl": "https://store.steampowered.com/app/5279840/",
+      "tagline": "로봇이 되서 지구를 청소하자",
+      "summary": "인류는 오래전에 지구를 떠났다.\n\n남은 건 산처럼 쌓인 인간들의 쓰레기와, 그것을 치우라는 임무 하나만 받은 로봇.\n\n처음에는 정말 단순하다.\n\n낡은 컴퓨터, TV, 자동차, 스토브, 심지어 녹슨 탱크까지 돌아다니며 직접 두들겨 패서 조각조각 부순다.\n\n그렇게 모은 고철은 프레스에 집어넣어 쓰레기 블록으로 압축한다.\n\n그런데 치우려고 압축한 쓰레기를 버리는 게 아니다.\n\n다시 위로 쌓는다.\n\n쓰레기 탑이 높아질수록 지상은 깨끗해지고 업그레이드 자원을 얻는다. 그걸로 운반량을 늘리고, 더 단단한 쓰레기를 박살낼 수 있게 되고, 거대한 자석과 충격파를 해금하고, 나중에는 고물을 대신 주워오는 청소 로봇들까지 만들어 자동화한다. 업그레이드는 100개 이상이다. 스팀 상점\n\n초반에는 고철 하나씩 주워 다니던 로봇이 후반에는 쓰레기 더미 전체를 폭파하고 블랙홀까지 날려대는 수준으로 성장한다. 중간중간 폐허 속을 탐험하며 업그레이드용 퍼즐도 풀어야 한다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/1ce0876f1db376812b8c9cfa469ddd85474a77f3/ss_1ce0876f1db376812b8c9cfa469ddd85474a77f3.1920x1080.jpg?t=1797610452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/a4604e87f209176e8dedf5023dda85afe6254203/ss_a4604e87f209176e8dedf5023dda85afe6254203.1920x1080.jpg?t=1797610452"
+      ],
+      "genres": [
+        "인크리멘탈",
+        "청소",
+        "시뮬레이션"
+      ],
+      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
+      "price": "₩8,950",
+      "releaseDate": "2026년 12월 1일",
+      "steamRating": "압도적으로 긍정적",
+      "tier": "A",
+      "reviews": [
+        {
+          "id": "2026-12-21-001",
+          "date": "2026-12-21",
+          "episode": "23",
+          "tier": "A",
+          "scores": {
+            "fun": 8,
+            "quality": 8,
+            "stream": 7.5,
+            "value": 7
+          },
+          "score": 7.6,
+          "oneLine": "로봇이 고철 모아서 청소하는데 업그레이드가 마싯다",
+          "body": "똥겜 대신 먹어주는 여자 포포입니다 제가 대신 먹어봤습니다.\n\n처음엔 답답한데 점점 배터리 업그레이드 하면서 \n훅훅 자동화가 이루어지는 게 도파민이 지림\n\n스캔 형식도 맵에 표시되고 하는 게 신박했고 근데 나는 실수...? 로 보물 하나를 마지막까지 못 찾아서\n왜 스캔이 안 된건지 모르겠지만.. 넘 작아서 그랬는지\n마지막 엔딩때 나오는 줄 알고 계속 찾아다님 ㅎㅎ\n\n걍 로봇한테 맡기고 바깥일 하러 다니면 되서\n난이도나 불쾌함은 낮은 게임\n\n점점 지구가 깨끗해지고 공기가 맑아지고\n풀이 자라는 게 힐링됨\n\n나중엔 거의 날아다니듯이 이동해서 시원해씀\n\n암튼 재미가 있었다~~\n\n추천~\n\n똥겜녀 평점 : 7.6 / 10\n등급 : A ( 맛있어요 )\nSteam : 추천 👍",
+          "playTime": "3.9시간",
           "recommend": "추천 👍"
         }
       ],
@@ -937,53 +937,6 @@
       "videos": []
     },
     {
-      "id": "steam-4001890",
-      "title": "낚시 방법",
-      "steamUrl": "https://store.steampowered.com/app/4001890/",
-      "tagline": "멀티 낚시 시뮬레이터",
-      "summary": "술을 마시며 배를 타다가 사고를 내서 작은 섬에 표류한 사람들이 낚시를 배워 집으로 돌아가는 물리 기반 낚시 게임.\n\n처음에는 장비도 무기도 없는 상태에서 물고기를 잡아 팔아 돈을 마련한다. 번 돈으로 더 좋은 낚싯대와 장비를 구입하고, 퀘스트를 해결하면서 새로운 섬으로 이동하게 된다.\n\n제목만 보면 평화로운 낚시 시뮬레이터 같지만 실제로는 물고기를 낚는 것뿐 아니라 직접 때리고 총으로 쏴서 잡을 수도 있다. 섬마다 보스급 생물과 더 위험한 물고기가 등장하며, 희귀 변종 물고기를 수집하는 요소도 있다.\n\n심지어 물고기를 공중으로 날린 뒤 총으로 맞히는 트릭샷에 성공하면 돈을 더 받고, 잡은 물고기를 가지고 도박까지 할 수 있다.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1787234618",
-      "media": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1787234618",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/48f6817fe466a7c9666605527558bf1fac48d0d2/ss_48f6817fe466a7c9666605527558bf1fac48d0d2.1920x1080.jpg?t=1787234618",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48/ss_5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48.1920x1080.jpg?t=1787234618",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/2a912cdbf746286400cece1ca607ac077c11a1dc/ss_2a912cdbf746286400cece1ca607ac077c11a1dc.1920x1080.jpg?t=1787234618",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2/ss_e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2.1920x1080.jpg?t=1787234618",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/65be87272efaa4bac87e16dc764a9535165effd2/ss_65be87272efaa4bac87e16dc764a9535165effd2.1920x1080.jpg?t=1787234618"
-      ],
-      "genres": [
-        "협동",
-        "물리",
-        "낚시"
-      ],
-      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
-      "price": "₩7,560 (할인가 ₩5,210)",
-      "releaseDate": "2026년 8월 20일",
-      "steamRating": "매우 긍정적",
-      "tier": "B",
-      "reviews": [
-        {
-          "id": "2026-08-26-001",
-          "date": "2026-08-26",
-          "episode": "04",
-          "tier": "B",
-          "scores": {
-            "fun": 8,
-            "quality": 7,
-            "stream": 7,
-            "value": 8
-          },
-          "score": 7.5,
-          "oneLine": "재밌게 에임연습하는 법. 물고기가 총을 잘 쏘게 도와준다. 낚시게임치고 재밌게 했다",
-          "body": "안녕하세요 똥겜녀 포포입니다\n\n멀티로 4명이서 했는데요\n처음 섬은 솔직히 먼지 몰라서 재미없어서 큰일 났다고 생각했는데 두번째 섬부터 총이 나와서 에임연습해서 재밌었어요\n\n막 특이한 게임은 느낌은 아니고 할만하다? 먹을만 하다?\n\n사실 시간이 없어서 엔딩까진 못 봤는데 엔딩까지 하면 도파민 싹 돌듯\n\n근데 배운전 멀미나요\n그리고 배에서 자꾸 사람이 떨어지고, 물건이 떨어지고 난리나요\n중간에 떨어져서 죽으면 전 섬에서 스폰되서 다시 데리러 가야함\n귀찬\n\n그거 외에는 재밌었다\n굿!\n추천합니다\n\n똥겜녀 평점 : 7.5 / 10\n등급 : B ( 먹을만해요 )\nSteam : 추천 👍",
-          "playTime": "2시간",
-          "recommend": "추천 👍"
-        }
-      ],
-      "recordType": "review",
-      "videos": []
-    },
-    {
       "id": "steam-4934370",
       "title": "우리 집에 비디오테이프 무더기로 있어!",
       "steamUrl": "https://store.steampowered.com/app/4934370/",
@@ -1024,6 +977,53 @@
           "oneLine": "정리 게임이 거기서 거기긴한데 멀티여서 솔직히 조금 더 재밌긴했다",
           "body": "안녕하세요 똥겜녀 포포입니다\n\n똑같은 정리게임 인데\n멀티가 되서 친구랑 하니까 솔직히 혼자하는 것보단 재밌어요\n근데 혼자하는 것도 다른 맛이긴함\n\n약간 불편한건 스킬 맘대로 못찍는 거랑\n장르 구분이 잘 안된다는 거?\n80년대 미국? 배경이라 공감은 안됩니다\n그래도 귀여워요\n\n멀티에서 스킬 오류도 조금 있는 듯?\n\n암튼 추천! \n\n똥겜녀 평점 : 6.8 / 10\n등급 : C ( 입맛 맞는 사람만 드세요 )\nSteam : 추천 👍",
           "playTime": "100분",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
+    {
+      "id": "steam-4001890",
+      "title": "낚시 방법",
+      "steamUrl": "https://store.steampowered.com/app/4001890/",
+      "tagline": "멀티 낚시 시뮬레이터",
+      "summary": "술을 마시며 배를 타다가 사고를 내서 작은 섬에 표류한 사람들이 낚시를 배워 집으로 돌아가는 물리 기반 낚시 게임.\n\n처음에는 장비도 무기도 없는 상태에서 물고기를 잡아 팔아 돈을 마련한다. 번 돈으로 더 좋은 낚싯대와 장비를 구입하고, 퀘스트를 해결하면서 새로운 섬으로 이동하게 된다.\n\n제목만 보면 평화로운 낚시 시뮬레이터 같지만 실제로는 물고기를 낚는 것뿐 아니라 직접 때리고 총으로 쏴서 잡을 수도 있다. 섬마다 보스급 생물과 더 위험한 물고기가 등장하며, 희귀 변종 물고기를 수집하는 요소도 있다.\n\n심지어 물고기를 공중으로 날린 뒤 총으로 맞히는 트릭샷에 성공하면 돈을 더 받고, 잡은 물고기를 가지고 도박까지 할 수 있다.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1787234618",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1787234618",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/48f6817fe466a7c9666605527558bf1fac48d0d2/ss_48f6817fe466a7c9666605527558bf1fac48d0d2.1920x1080.jpg?t=1787234618",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48/ss_5f867d8c9b03c63867cc95b7bfaa4a3d2193ea48.1920x1080.jpg?t=1787234618",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/2a912cdbf746286400cece1ca607ac077c11a1dc/ss_2a912cdbf746286400cece1ca607ac077c11a1dc.1920x1080.jpg?t=1787234618",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2/ss_e15ab15c09cd3f6ec06d4ffacdf07f6c2b679db2.1920x1080.jpg?t=1787234618",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/65be87272efaa4bac87e16dc764a9535165effd2/ss_65be87272efaa4bac87e16dc764a9535165effd2.1920x1080.jpg?t=1787234618"
+      ],
+      "genres": [
+        "협동",
+        "물리",
+        "낚시"
+      ],
+      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
+      "price": "₩7,560 (할인가 ₩5,210)",
+      "releaseDate": "2026년 8월 20일",
+      "steamRating": "매우 긍정적",
+      "tier": "B",
+      "reviews": [
+        {
+          "id": "2026-08-26-001",
+          "date": "2026-08-26",
+          "episode": "04",
+          "tier": "B",
+          "scores": {
+            "fun": 8,
+            "quality": 7,
+            "stream": 7,
+            "value": 8
+          },
+          "score": 7.5,
+          "oneLine": "재밌게 에임연습하는 법. 물고기가 총을 잘 쏘게 도와준다. 낚시게임치고 재밌게 했다",
+          "body": "안녕하세요 똥겜녀 포포입니다\n\n멀티로 4명이서 했는데요\n처음 섬은 솔직히 먼지 몰라서 재미없어서 큰일 났다고 생각했는데 두번째 섬부터 총이 나와서 에임연습해서 재밌었어요\n\n막 특이한 게임은 느낌은 아니고 할만하다? 먹을만 하다?\n\n사실 시간이 없어서 엔딩까진 못 봤는데 엔딩까지 하면 도파민 싹 돌듯\n\n근데 배운전 멀미나요\n그리고 배에서 자꾸 사람이 떨어지고, 물건이 떨어지고 난리나요\n중간에 떨어져서 죽으면 전 섬에서 스폰되서 다시 데리러 가야함\n귀찬\n\n그거 외에는 재밌었다\n굿!\n추천합니다\n\n똥겜녀 평점 : 7.5 / 10\n등급 : B ( 먹을만해요 )\nSteam : 추천 👍",
+          "playTime": "2시간",
           "recommend": "추천 👍"
         }
       ],

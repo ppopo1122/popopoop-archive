@@ -50,7 +50,7 @@ function filterValues() {
     if (filter.sort === 'score') return (reviewOf(b).score ?? -1) - (reviewOf(a).score ?? -1);
     if (filter.sort === 'title') return a.title.localeCompare(b.title, 'ko');
     if (filter.sort === 'tier') return (tierOrder.indexOf(a.tier) < 0 ? 99 : tierOrder.indexOf(a.tier)) - (tierOrder.indexOf(b.tier) < 0 ? 99 : tierOrder.indexOf(b.tier));
-    return reviewOf(b).date.localeCompare(reviewOf(a).date);
+    return reviewOf(b).date.localeCompare(reviewOf(a).date) || (reviewOf(b).id || "").localeCompare(reviewOf(a).id || "");
   });
 }
 function renderResults() {
