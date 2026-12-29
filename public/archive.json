@@ -1,11 +1,104 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T16:25:26.042Z",
+  "updatedAt": "2026-12-29T12:54:47.956Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
   },
   "games": [
+    {
+      "id": "steam-5518400",
+      "title": "A Game About Digging For Worms",
+      "steamUrl": "https://store.steampowered.com/app/5518400/",
+      "tagline": "땅파고 지렁이 팔아서 돈 모으는 게임",
+      "summary": "당신에게 주어진 것은 작은 정원과 삽 한 자루.\n\n그리고 지렁이가 절실하게 필요하다는 늙은 선원 한 명.\n\n도대체 어디에 쓰는 건지, 몇 마리가 필요한 건지 알려주지도 않는다.\n\n일단 땅을 파보니 흙벽 사이로 지렁이가 꿈틀거린다. 지렁이를 잡아 부두에 있는 선원에게 가져다주면 돈을 받을 수 있다.\n\n그 돈으로 더 좋은 장비를 구매하고 땅을 파다 보면 석탄과 금, 다이아몬드까지 발견하게 된다.\n\n나중에는 거대한 드릴 두 개가 달린 굴착 로봇에 직접 탑승해 땅을 갈아엎을 수 있다.\n\n그런데 지하 깊숙한 곳에는 오래된 광산과 침몰한 배, 정체불명의 비밀 암호까지 숨겨져 있다.\n\n도대체 이 집 마당에는 뭐가 묻혀 있는 걸까? store.steampowered.com",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1798545059",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b6331dfc2ea008dc2a28f85b0e66530c9f38efe0/header.jpg?t=1798545059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/b3b1f80131a7fe2c67c6b36641ecb9d9ea3e4896/ss_b3b1f80131a7fe2c67c6b36641ecb9d9ea3e4896.1920x1080.jpg?t=1798545059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/a8fbfa05e4f29c5b8d8da3ee6133e671f2884e0e/ss_a8fbfa05e4f29c5b8d8da3ee6133e671f2884e0e.1920x1080.jpg?t=1798545059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/80c06e5759d5813459bd58f4908a17cee86eeef8/ss_80c06e5759d5813459bd58f4908a17cee86eeef8.1920x1080.jpg?t=1798545059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/d9f8db0151159a406e634f1d8510d7f7f1ec812e/ss_d9f8db0151159a406e634f1d8510d7f7f1ec812e.1920x1080.jpg?t=1798545059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/04b3b3d3587edeea9a3079ca4c54089e061b0dae/ss_04b3b3d3587edeea9a3079ca4c54089e061b0dae.1920x1080.jpg?t=1798545059"
+      ],
+      "genres": [
+        "인크리멘탈",
+        "탐험",
+        "시뮬레이션"
+      ],
+      "players": "싱글 플레이어 / 멀티플레이어 / 협동 / 온라인 협동",
+      "price": "₩7,800",
+      "releaseDate": "2026년 12월 23일",
+      "steamRating": "긍정적",
+      "tier": "B",
+      "reviews": [
+        {
+          "id": "2026-12-29-001",
+          "date": "2026-12-29",
+          "episode": "26",
+          "tier": "B",
+          "scores": {
+            "fun": 8,
+            "quality": 6.5,
+            "stream": 8,
+            "value": 6.5
+          },
+          "score": 7.3,
+          "oneLine": "땅파는 거 조아 지네 싫어",
+          "body": "안녕하세요 똥겜 대신 먹어주는 여자 똥겜녀 포포입니다. 제가 대신 먹어봤습니다.\n\n원래 땅파는 거 좋아해서 당근겜 마냥 먼가 모험도 있어보이길래\n사봤는데\n땅 파면서 보물도 나오고 숨겨진 장소도 나오고\n이것저것 신기한 것들이 간간히 나와서\n스토리 진행하는데에 지루한 느낌은 전혀 없고\n돈도 막 딸려서 힘들다 느낌도 없었습니다\n\n다만....... 제 불행의 시작은.... 로봇을 사면서부터 였어요....\n\n제 드릴은 하늘을 뚫는 드릴인데... 로봇을 사야할거같은\n느낌이 계속 들어서.... 사봤는데....\n\n근데.. 그 로봇... 좋아요.. 좋은데....\n저는 작잖아요.. 로봇은 졸라 크잖아요...\n제가 지나쳐온 73M 아래를 내려가질 못해서\n\n그 73M를 로봇이 지나갈 수 있게 로봇으로 뚫고 맨손으로 뚫고\n돌에 걸려서 곡괭이로 돌 부수고.. 하면서 1시간을 더 소요했더니...\n\n저는 그만 지쳐버렸습니다....\n\n다음 스토리 미션이 75M 도달하기였는데... 그냥 드릴로             2분만 캤으면 됐는데 거기서 로봇을 사가지고....\n\n아이고\n\n그래도 괜찮아요... 로봇으로 1시간동안 개고생했지만\n로봇이 그래도 지렁이 많이 캐줘서\n아 맞다 로봇 자동아니고 내가 타는거임\n암튼 로봇 탄 제가 지렁이 많이 캐서\n\n업글 많이 했더니\n살림살이 많이 조아지긴 했습니다\n\n근데...\n로봇만 아니였음...\n진짜 코앞이던데....\n얼마 안 남았었는데....\n\n아니에요 게임 한시간 더 하고 좋죠 뭐\n\n근데 엔딩 솔직히 엥? 합니다\n\n이거 얼리액세스 인가요?\n아니면 진짜 ... 인가요...?\n\n겜진녀로서... 솔직히 엔딩 에바인거....\n아시죠...?\n\n원만한 해결을 부탁드립니다..\n\n그리고 첫인상은 솔직히 AI 느낌이 나는게 좀 많아서\n흐음 했는데\n\n중후반쯤엔 그런 거 딱히 신경 안 쓸 정도로 게임성 나쁘지 않았고\n\n로봇 가동하면서부터 자동으로 그래픽이 낮아지던데\n걍 고정하는게.. 나을듯...?\n\n거의 30분 넘게 90년대 그래픽으로 게임함\n\n마지막로 진짜 마지막\n상점에 트로피인지 뭐 유물? 그런거 놓여져 있는 선반 9칸이던데 저는 3칸 채워져 있던데...\n혹시 6개 더 있는 거에용...?\n\n아님 그냥 비워둔 거에요...? 제발 알려주세요\n\n게임을 끌수가 없어요\n\n암튼 재밌게 즐기다 갑니다 추천~~\n\n아 진짜 진짜 마지막 그 숨겨진 도전과제\n플레이어 99퍼가 놓치는거\n그거 머임??? 제발 뭐임????? 뭐에요????\n\n\n똥겜녀 평점 : 7.3 / 10\n등급 : B ( 먹을만해요 )\nSteam : 추천 👍",
+          "playTime": "5시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
+    {
+      "id": "steam-5532730",
+      "title": "Christmas Toys Restoration",
+      "steamUrl": "https://store.steampowered.com/app/5532730/",
+      "tagline": "크리스마스 선물을 수리해주자",
+      "summary": "크리스마스트리 아래 놓여 있는 의문의 상자 하나.\n\n상자 안에는 오랜 세월을 거쳐 망가진 장난감들과 저마다의 사연이 담긴 편지가 들어 있다.\n\n플레이어는 장난감을 직접 분해하고 녹을 제거하거나 망가진 부품을 교체하고, 벗겨진 페인트를 다시 칠해 장난감에 새로운 생명을 불어넣어야 한다.\n\n호두까기 인형의 턱을 고쳐 진짜 호두를 깨보고, 움직이지 않는 산타의 태엽을 고치거나 오래된 오르골을 복원해 다시 음악이 흘러나오게 만들 수도 있다.\n\n수리가 끝나면 아이의 이름을 적고 직접 선물을 포장한 뒤 굴뚝을 통해 산타에게 보내면 된다. store.steampowered.com\n\n크리스마스판 ReStory + 장난감 복원 ASMR + 산타 하청업체 체험",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/54a4ef35cf01e09a051718833f7f441f3275b73e/header.jpg?t=1798206771",
+      "media": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/54a4ef35cf01e09a051718833f7f441f3275b73e/header.jpg?t=1798206771",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/2a2e946ec2820b761994d3f349ae7e4b1dbadcce/ss_2a2e946ec2820b761994d3f349ae7e4b1dbadcce.1920x1080.jpg?t=1798206771",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/85ee9dcd0fcb64d2c433e5004b9d1485b303752c/ss_85ee9dcd0fcb64d2c433e5004b9d1485b303752c.1920x1080.jpg?t=1798206771",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/2535ce42cdff8907f530b77f74d3756e609b958f/ss_2535ce42cdff8907f530b77f74d3756e609b958f.1920x1080.jpg?t=1798206771",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/dfbb67cad3d4db3042d7aaabf7b5202f1d041014/ss_dfbb67cad3d4db3042d7aaabf7b5202f1d041014.1920x1080.jpg?t=1798206771",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/ad06b453428ad5dcc0551a87af9a97f59743fd46/ss_ad06b453428ad5dcc0551a87af9a97f59743fd46.1920x1080.jpg?t=1798206771"
+      ],
+      "genres": [
+        "수리",
+        "시뮬레이션"
+      ],
+      "players": "싱글 플레이어",
+      "price": "₩5,600원",
+      "releaseDate": "2026년 12월 16일",
+      "steamRating": "긍정적",
+      "tier": "C",
+      "reviews": [
+        {
+          "id": "2026-12-23-001",
+          "date": "2026-12-23",
+          "episode": "25",
+          "tier": "C",
+          "scores": {
+            "fun": 6,
+            "quality": 8.5,
+            "stream": 7,
+            "value": 6
+          },
+          "score": 6.9,
+          "oneLine": "선물 수리하는 힐링 겜 생각보다 많이 짧음",
+          "body": "안녕하세요 똥겜 대신 먹어주는 여자 포포입니다 제가 대신 먹어봤습니다.\n\n딱 고장난 물건 수리해서 청소하고 제대로 그거 하는\n힐링 게임\n\n이쪽류 정석 느낌인데\n오히려 약간 칠 벗기기나 칠하는 거나 등등은 완전 세심하게 된 건 아니고 대충대충해도되서 약간 아주 약간 진짜 살짝 캐주얼?\n\n크리스마스니까 기념으로 짧게 하는 것도 나쁘지 않음\n\n가격은 할인 할때 사야 좋을 거 같아요 볼륨이 크지 않아서\n다 하고 나니까 어? 벌써 끝? 이런 느낌이 있어가지구...\n\n약간 꼬아서 마지막에 이벤트 느낌의 퍼즐이 있는데\n그게 젤 재미있긴함\n\n아무래도 힐링류다보니? 근데 난이도가 안 어려워서 이거 또한 약간 아쉽\n\n좀 많이 어렵거나 복잡했으면 더 좋았을듯\n근데 애초에 좀 가볍게 만들어진 게임인 거 같아서\n\n납득은 됩니다\n대신에 할인할때 사세용~~\n\n다른 시리즈도 할인 많이 하면 살 거 같아요\n\n추천~~\n\n똥겜녀 평점 : 6.9 / 10\n등급 : C ( 입맛맞는 사람만 드세요 )\nSteam : 추천 👍",
+          "playTime": "2시간",
+          "recommend": "추천 👍"
+        }
+      ],
+      "recordType": "review",
+      "videos": []
+    },
     {
       "id": "steam-1859280",
       "title": "7 Days to End with You",
