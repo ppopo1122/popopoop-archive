@@ -23,23 +23,6 @@
       ]
     },
     {
-      "id": "6bea90e4-66c8-46b6-b598-90a09172aeb0",
-      "targetId": "steam-4731230",
-      "title": "끝나지않는NowLoading",
-      "steamUrl": "",
-      "image": "",
-      "playedAt": "",
-      "summary": "",
-      "genres": [],
-      "videos": [
-        {
-          "title": "1편",
-          "url": "https://vod.sooplive.com/player/215203133?change_second=4369",
-          "liveDate": "2026-12-13"
-        }
-      ]
-    },
-    {
       "id": "425baf3c-b2a6-4275-a589-ce37da94d9d0",
       "targetId": "steam-4150720",
       "title": "PUKEY GODDESS SHOT TRICK",
@@ -143,6 +126,29 @@
           "title": "단편",
           "url": "https://vod.sooplive.com/player/197271973?change_second=8369",
           "liveDate": "2026-05-31"
+        }
+      ]
+    },
+    {
+      "id": "6bea90e4-66c8-46b6-b598-90a09172aeb0",
+      "targetId": "steam-4731230",
+      "title": "끝나지않는NowLoading",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "1편",
+          "url": "https://vod.sooplive.com/player/215203133?change_second=4369",
+          "liveDate": "2026-12-13"
+        },
+        {
+          "title": "2편 完",
+          "url": "https://vod.sooplive.com/player/215331541?change_second=19118",
+          "liveDate": "2026-12-14"
         }
       ]
     }
