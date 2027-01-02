@@ -508,6 +508,24 @@
           "liveDate": "2026-10-16"
         }
       ]
+    },
+    {
+      "id": "69e9d73d-a3e6-4128-8b00-4cf2ac6d0607",
+      "targetId": "steam-4353350",
+      "title": "Meeple Incremental",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/207371463?change_second=7498",
+          "liveDate": "2026-09-17"
+        }
+      ]
     }
   ]
 }

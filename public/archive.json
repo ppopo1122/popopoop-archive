@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T04:12:29.647Z",
+  "updatedAt": "2027-01-02T04:13:57.338Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
@@ -917,7 +917,13 @@
         }
       ],
       "recordType": "review",
-      "videos": []
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/207371463?change_second=7498",
+          "liveDate": "2026-09-17"
+        }
+      ]
     },
     {
       "id": "steam-3170490",
