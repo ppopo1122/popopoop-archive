@@ -359,6 +359,24 @@
           "liveDate": "2026-10-23"
         }
       ]
+    },
+    {
+      "id": "f48ed5a0-d771-40e2-8c49-cea57d5a5303",
+      "targetId": "steam-3170490",
+      "title": "캣미이프유캔",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/206743013?change_second=6453",
+          "liveDate": "2026-09-10"
+        }
+      ]
     }
   ]
 }
