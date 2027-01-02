@@ -210,6 +210,24 @@
           "liveDate": "2026-12-21"
         }
       ]
+    },
+    {
+      "id": "de85e34c-6b91-4391-a9a1-686f9b4b858c",
+      "targetId": "steam-5279840",
+      "title": "SCRAPSCRAP",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/215958563?change_second=16376",
+          "liveDate": "2026-12-21"
+        }
+      ]
     }
   ]
 }
