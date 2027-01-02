@@ -490,6 +490,24 @@
           "liveDate": "2026-10-14"
         }
       ]
+    },
+    {
+      "id": "009953ab-dd7c-4c63-95c7-f48bf47c8fb3",
+      "targetId": "steam-2069070",
+      "title": "Hay! One Billion!",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/209984021?change_second=9093",
+          "liveDate": "2026-10-16"
+        }
+      ]
     }
   ]
 }
