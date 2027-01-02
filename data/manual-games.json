@@ -174,6 +174,24 @@
           "liveDate": "2026-12-23"
         }
       ]
+    },
+    {
+      "id": "a76322f6-d3b4-4fc8-a230-e00eb49b61b5",
+      "targetId": "steam-5518400",
+      "title": "A Game About Digging For Worms",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/216682019?change_second=4837",
+          "liveDate": "2026-12-29"
+        }
+      ]
     }
   ]
 }
