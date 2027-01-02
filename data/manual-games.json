@@ -323,6 +323,24 @@
           "liveDate": "2026-12-19"
         }
       ]
+    },
+    {
+      "id": "715708ad-d7ee-4bcf-9b27-09ac9b352e17",
+      "targetId": "steam-4991240",
+      "title": "Witch Cabin Cleanup",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "1편",
+          "url": "https://vod.sooplive.com/player/214233425?change_second=719",
+          "liveDate": "2026-12-02"
+        }
+      ]
     }
   ]
 }
