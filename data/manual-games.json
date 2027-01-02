@@ -431,6 +431,29 @@
           "liveDate": "2026-08-26"
         }
       ]
+    },
+    {
+      "id": "f779e22f-7fcd-4826-965c-a7133dc30d82",
+      "targetId": "steam-4001890",
+      "title": "낚시 방법",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "1편",
+          "url": "https://vod.sooplive.com/player/205418215?change_second=2832",
+          "liveDate": "2026-08-26"
+        },
+        {
+          "title": "2편 完",
+          "url": "https://vod.sooplive.com/player/205736551?change_second=4351",
+          "liveDate": "2026-08-30"
+        }
+      ]
     }
   ]
 }
