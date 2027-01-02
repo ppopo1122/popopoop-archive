@@ -251,6 +251,24 @@
           "liveDate": "2026-11-04"
         }
       ]
+    },
+    {
+      "id": "2e52c84e-9234-4a35-9ca3-d3969199297c",
+      "targetId": "steam-4268200",
+      "title": "Excremental Game",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/204657087?change_second=5505",
+          "liveDate": "2026-08-18"
+        }
+      ]
     }
   ]
 }
