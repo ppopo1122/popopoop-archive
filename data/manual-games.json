@@ -454,6 +454,42 @@
           "liveDate": "2026-08-30"
         }
       ]
+    },
+    {
+      "id": "fbde52f1-9ddb-42ae-9936-ee984d990005",
+      "targetId": "steam-4992070",
+      "title": "Sort Them Ducks",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/204469131?change_second=3608",
+          "liveDate": "2026-08-16"
+        }
+      ]
+    },
+    {
+      "id": "ac177759-9b15-4294-b8f3-5e79fb400b61",
+      "targetId": "steam-5085740",
+      "title": "Needle In A Haystack",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/209792731?change_second=6553",
+          "liveDate": "2026-10-14"
+        }
+      ]
     }
   ]
 }

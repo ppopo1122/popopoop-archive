@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T04:08:09.738Z",
+  "updatedAt": "2027-01-02T04:11:30.955Z",
   "brand": {
     "title": "똥겜녀",
     "subtitle": "포포가 직접 해보고 남긴 게임 기록"
@@ -859,7 +859,13 @@
         }
       ],
       "recordType": "review",
-      "videos": []
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/209792731?change_second=6553",
+          "liveDate": "2026-10-14"
+        }
+      ]
     },
     {
       "id": "steam-4353350",
@@ -1323,7 +1329,13 @@
         }
       ],
       "recordType": "review",
-      "videos": []
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/204469131?change_second=3608",
+          "liveDate": "2026-08-16"
+        }
+      ]
     },
     {
       "id": "game-ReStory%3A%20Chill%20Electronics%20Repairs",
