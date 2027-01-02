@@ -377,6 +377,24 @@
           "liveDate": "2026-09-10"
         }
       ]
+    },
+    {
+      "id": "cc4e3aa3-53a9-434f-a433-93912ed3aaf4",
+      "targetId": "steam-4073860",
+      "title": "쭉쭉주식회사",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/205653441?change_second=3418",
+          "liveDate": "2026-08-29"
+        }
+      ]
     }
   ]
 }
