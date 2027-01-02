@@ -395,6 +395,24 @@
           "liveDate": "2026-08-29"
         }
       ]
+    },
+    {
+      "id": "036ed9b1-8b4e-478a-bee4-50e22dfba723",
+      "targetId": "steam-4928820",
+      "title": "Shelve the Potions!",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/205521961?change_second=4038",
+          "liveDate": "2026-08-27"
+        }
+      ]
     }
   ]
 }
