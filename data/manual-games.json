@@ -413,6 +413,24 @@
           "liveDate": "2026-08-27"
         }
       ]
+    },
+    {
+      "id": "94bdde73-daab-4818-95bf-f38d5a0bc524",
+      "targetId": "steam-4934370",
+      "title": "우리 집에 비디오테이프 무더기로 있어!",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/205418215?change_second=10549",
+          "liveDate": "2026-08-26"
+        }
+      ]
     }
   ]
 }
