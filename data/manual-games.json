@@ -269,6 +269,24 @@
           "liveDate": "2026-08-18"
         }
       ]
+    },
+    {
+      "id": "7781772a-b26b-415f-b729-139c5435ef13",
+      "targetId": "steam-4656000",
+      "title": "BOMBANANA!",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/206208413?change_second=5412",
+          "liveDate": "2026-09-04"
+        }
+      ]
     }
   ]
 }
