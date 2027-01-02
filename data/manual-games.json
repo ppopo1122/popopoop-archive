@@ -287,6 +287,24 @@
           "liveDate": "2026-09-04"
         }
       ]
+    },
+    {
+      "id": "ea4cb778-83ed-414a-ad57-6a05a4ead947",
+      "targetId": "game-ReStory%3A%20Chill%20Electronics%20Repairs",
+      "title": "ReStory: Chill Electronics Repairs",
+      "steamUrl": "",
+      "image": "",
+      "playedAt": "",
+      "tagline": "",
+      "summary": "",
+      "genres": [],
+      "videos": [
+        {
+          "title": "단편",
+          "url": "https://vod.sooplive.com/player/203952379?change_second=5115",
+          "liveDate": "2026-08-10"
+        }
+      ]
     }
   ]
 }
